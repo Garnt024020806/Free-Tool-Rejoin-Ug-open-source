@@ -6,7 +6,7 @@ An automatic Roblox rejoin tool for UG Phone + Termux (use it only with your own
 
 > The program has an English mode too: open menu **3** and choose option **5 "Language / ภาษา"** (it restarts itself), or start it with `REJOIN_LANG=en python rejoin.py`. The default language is Thai. Menu numbers are the same in both languages.
 
-**Download Material:** https://gofile.io/d/1y4Uo29l
+**Download Material:** https://gofile.io/d/YMZxUQMm
 
 ## Quick Install (read just this part)
 
